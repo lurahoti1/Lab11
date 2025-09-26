@@ -1,1 +1,1 @@
-# Lab11
+Në këto dy laboratorë kam ndërtuar skripte praktike në Python duke përdorur komandat break, continue dhe operatorët aritmetikë, krahasimi dhe logjikë. Kam përdorur vetëm struktura bazike si input(), print(), if/else, while, dhe variabla të thjeshta.
